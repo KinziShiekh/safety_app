@@ -1,0 +1,59 @@
+name: women_saftey_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management with GetX
+  get: ^4.6.6
+
+  # Location Services
+  geolocator: ^10.1.0
+
+  # Permissions
+  permission_handler: ^11.0.1
+
+  # URL Launcher (calls, SMS)
+  url_launcher: ^6.2.2
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Firebase — all three must come from the same BoM snapshot.
+  # Using BoM 3.11.x compatible versions (May 2025).
+  # DO NOT mix major versions (e.g. core ^2.x with auth ^5.x).
+  firebase_core: ^3.14.0
+  firebase_auth: ^5.6.0
+  cloud_firestore: ^5.6.9
+
+  # Google Fonts
+  google_fonts: ^6.1.0
+
+  # Contacts Service
+  flutter_contacts: ^1.1.9
+
+  # Share functionality
+  share_plus: ^7.2.1
+
+  # Audio Recording
+  flutter_sound: ^9.2.13
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
